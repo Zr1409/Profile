@@ -32,10 +32,13 @@ export interface Project {
     layer: string;
     details: string;
   }[];
-  challengeAndSolution?: {
+  challenges?: {
     challenge: string;
     solution: string;
-  };
+  }[];
+  results?: string[];
+  /** Attribution shown wherever the project appears, e.g. when it builds on someone else's work. */
+  credit?: string;
 }
 
 export interface ExperienceItem {

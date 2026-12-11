@@ -88,14 +88,16 @@ export const CaseStudyDialog: React.FC<CaseStudyDialogProps> = ({ project, onClo
             {project.teamSize && <div><span>TEAM</span><strong><Users size={14} aria-hidden="true" /> {project.teamSize}</strong></div>}
             {project.timeline && <div><span>TIMELINE</span><strong><CalendarDays size={14} aria-hidden="true" /> {project.timeline}</strong></div>}
           </div>
-          {project.context && <section className="case-section"><h3>Problem & context</h3><p>{project.context}</p></section>}
-          {project.contributions && <section className="case-section"><h3>My role & contributions</h3><ul>{project.contributions.map(item => <li key={item}>{item}</li>)}</ul></section>}
-          <section className="case-section"><h3>Main workflows</h3><ul>{project.keyFeatures.map((feature) => <li key={feature}>{feature}</li>)}</ul></section>
+          {project.credit && <p className="case-credit">{project.credit}</p>}
+          {project.context && <section className="case-section"><h3>Problem & solution</h3><p>{project.context}</p></section>}
+          <section className="case-section"><h3>Key features</h3><ul>{project.keyFeatures.map((feature) => <li key={feature}>{feature}</li>)}</ul></section>
           {project.workflows && <section className="case-section"><h3>User journeys</h3><div className="case-workflows">{project.workflows.map(workflow => <div key={workflow.title}><h4>{workflow.title}</h4><ol>{workflow.steps.map(step => <li key={step}>{step}</li>)}</ol></div>)}</div></section>}
-          {!!project.architectureHighlights?.length && <section className="case-section"><h3>Technical approach</h3><div className="case-architecture">{project.architectureHighlights.map((item) => <div key={item.layer}><span>{item.layer}</span><p>{item.details}</p></div>)}</div></section>}
-          {project.challengeAndSolution && <section className="case-section"><h3><Wrench size={16} /> Challenge & solution</h3><div className="case-challenge"><p><strong>Challenge</strong>{project.challengeAndSolution.challenge}</p><p><strong>Solution</strong>{project.challengeAndSolution.solution}</p></div></section>}
-          <section className="case-section"><h3>Technology</h3><div className="case-tech">{project.techStack.map((tech) => <span key={tech}>{tech}</span>)}</div></section>
-          <div className="case-actions"><a href={project.githubUrl} target="_blank" rel="noreferrer"><GitHubIcon className="w-4 h-4" /> GitHub <ArrowUpRight size={14} /></a>{project.liveUrl && <a href={project.liveUrl} target="_blank" rel="noreferrer">Live demo <ArrowUpRight size={14} /></a>}</div>
+          {!!project.architectureHighlights?.length && <section className="case-section"><h3>Technical architecture</h3><div className="case-architecture">{project.architectureHighlights.map((item) => <div key={item.layer}><span>{item.layer}</span><p>{item.details}</p></div>)}</div></section>}
+          {project.contributions && <section className="case-section"><h3>My contributions</h3><ul>{project.contributions.map(item => <li key={item}>{item}</li>)}</ul></section>}
+          <section className="case-section"><h3>Technology stack</h3><div className="case-tech">{project.techStack.map((tech) => <span key={tech}>{tech}</span>)}</div></section>
+          {!!project.challenges?.length && <section className="case-section"><h3><Wrench size={16} aria-hidden="true" /> Challenges & solutions</h3>{project.challenges.map(item => <div key={item.challenge} className="case-challenge"><p><strong>Challenge</strong>{item.challenge}</p><p><strong>Solution</strong>{item.solution}</p></div>)}</section>}
+          {!!project.results?.length && <section className="case-section"><h3>Results</h3><ul>{project.results.map(item => <li key={item}>{item}</li>)}</ul></section>}
+          <div className="case-actions">{project.liveUrl && <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="case-action-primary">Live demo <ArrowUpRight size={14} aria-hidden="true" /><span className="sr-only"> (opens in a new tab)</span></a>}<a href={project.githubUrl} target="_blank" rel="noopener noreferrer"><GitHubIcon className="w-4 h-4" /> GitHub <ArrowUpRight size={14} aria-hidden="true" /><span className="sr-only"> (opens in a new tab)</span></a></div>
         </article>
       </div>,
     document.body

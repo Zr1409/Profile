@@ -1,17 +1,24 @@
 [
   {
-    "file": "minlish/home.webp",
+    "file": "duland/brand-section.webp",
     "width": 1440,
     "height": 1000,
-    "source": "https://minlish-websites.vercel.app/",
-    "note": "Screenshot captured directly from the public live website."
+    "source": "https://duland.tranvandu.cv/",
+    "note": "Captured from the public live website (homepage introduction section) at 1440x1000 on 2026-12-12."
   },
   {
-    "file": "minlish/features.webp",
+    "file": "duland/subdivision.webp",
     "width": 1440,
     "height": 1000,
-    "source": "https://minlish-websites.vercel.app/",
-    "note": "Screenshot captured directly from the public live website feature section."
+    "source": "https://duland.tranvandu.cv/",
+    "note": "Captured from the public live website (Le Centre subdivision page) at 1440x1000 on 2026-12-12."
+  },
+  {
+    "file": "duland/home.webp",
+    "width": 1440,
+    "height": 1000,
+    "source": "https://duland.tranvandu.cv/",
+    "note": "Captured from the public live website (homepage) at 1440x1000 on 2026-12-12."
   },
   {
     "file": "talenthub/home.webp",
@@ -40,13 +47,6 @@
     "height": 867,
     "source": "BookNest project report, chapter 4, figure 6, word/media/image98.png",
     "note": "Original book detail implementation screenshot extracted from the local project report."
-  },
-  {
-    "file": "minlish/study-workflow.webp",
-    "width": 1440,
-    "height": 1000,
-    "source": "https://minlish-websites.vercel.app/",
-    "note": "Direct public website capture of the three-step study workflow. No authentication or learner data was used."
   },
   {
     "file": "talenthub/platform-features.webp",

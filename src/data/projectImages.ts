@@ -2,10 +2,10 @@ import type { ProjectScreenshot } from '../types/portfolio';
 
 // Original captures only. Source details are in public/images/projects/sources.json.
 export const PROJECT_IMAGES: Record<string, ProjectScreenshot[]> = {
-  minlish: [
-    { src: '/images/projects/minlish/home.webp', previewSrc: '/images/projects/minlish/home-840.webp', title: 'Homepage', alt: 'MinLish live homepage with its vocabulary learning introduction and flashcard', width: 1440, height: 1000, source: 'Live website capture' },
-    { src: '/images/projects/minlish/features.webp', previewSrc: '/images/projects/minlish/features-840.webp', title: 'Learning features', alt: 'Learning features on the live MinLish website', width: 1440, height: 1000, source: 'Live website capture' },
-    { src: '/images/projects/minlish/study-workflow.webp', previewSrc: '/images/projects/minlish/study-workflow-840.webp', title: 'Study workflow', alt: 'MinLish three-step study workflow covering vocabulary sets, spaced repetition and progress tracking', width: 1440, height: 1000, source: 'Live website capture' },
+  duland: [
+    { src: '/images/projects/duland/home.webp', previewSrc: '/images/projects/duland/home-840.webp', title: 'Homepage', alt: 'DuLand homepage with the new DuLand Residences logo over the hero image', width: 1440, height: 1000, source: 'Live website capture' },
+    { src: '/images/projects/duland/subdivision.webp', previewSrc: '/images/projects/duland/subdivision-840.webp', title: 'Subdivision page', alt: 'Le Centre subdivision page on the live DuLand website with the DuLand header', width: 1440, height: 1000, source: 'Live website capture' },
+    { src: '/images/projects/duland/brand-section.webp', previewSrc: '/images/projects/duland/brand-section-840.webp', title: 'Rebranded content', alt: 'DuLand homepage introduction section using the navy and champagne brand palette', width: 1440, height: 1000, source: 'Live website capture' },
   ],
   talenthub: [
     { src: '/images/projects/talenthub/home.webp', previewSrc: '/images/projects/talenthub/home-840.webp', title: 'Homepage', alt: 'Original TalentHub homepage introducing its freelancer and employer platform', width: 1440, height: 1000, source: 'Original frontend capture' },

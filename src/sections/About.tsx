@@ -1,11 +1,4 @@
-import { PERSONAL_INFO } from '../data/portfolioData';
-import { Database, Layers, Users } from 'lucide-react';
-
-const FOCUS_AREAS = [
-  { icon: Database, title: 'A solid backend foundation', description: 'Java and Spring Boot REST APIs, relational database design, JPA/Hibernate and authentication with Spring Security.' },
-  { icon: Layers, title: 'A connected product experience', description: 'React and TypeScript interfaces connected to application APIs, with experience in AngularJS and third-party integrations.' },
-  { icon: Users, title: 'Ownership and collaboration', description: 'Solo development on MinLish, leadership in two-person project teams, and practical collaboration through internships.' },
-];
+import { CORE_COMPETENCIES, DEVELOPMENT_PRINCIPLES, PERSONAL_INFO } from '../data/portfolioData';
 
 export const About = () => (
   <section id="about" aria-labelledby="about-heading" className="section about-section">
@@ -28,22 +21,38 @@ export const About = () => (
             <h2 id="about-heading" data-reveal-title>About me</h2>
             <p className="about-lead" data-reveal-copy>{PERSONAL_INFO.manifesto}</p>
           </div>
-          <p className="body-copy">My background spans aeronautical engineering and software development. Today, I focus on Java and Spring Boot, with React on the frontend.</p>
-          <p className="body-copy">I've applied that foundation to learning, recruitment and e-commerce applications. For MinLish, I worked independently across system design, the database, backend and interface. On TalentHub and BookNest, I led two-person teams while contributing as a fullstack developer.</p>
-          <p className="body-copy">My internships gave me practical experience building Java APIs, integrating frontend features and checking application behavior with JUnit, Mockito and Postman. I'm now looking for a full-time Java or Fullstack role where I can contribute, learn from feedback and keep improving my craft.</p>
+          <p className="body-copy">I'm a Fullstack Developer working mainly with Java, Spring Boot and React. I moved into software after a degree in aeronautical engineering, and I'm currently studying Software Development at HCMUTE.</p>
+          <p className="body-copy">In two internships I built Spring REST APIs, secured them with Spring Security, persisted data with JPA/Hibernate and integrated them with Angular frontends, testing with JUnit, Mockito and Postman. On TalentHub and BookNest I led two-person teams and owned the database and interface design as well as fullstack features.</p>
+          <div className="about-objective">
+            <h3>Career objective</h3>
+            <p>{PERSONAL_INFO.careerObjective}</p>
+          </div>
         </div>
       </div>
-      <div className="about-focus" aria-label="What I bring to a development team">
-        {FOCUS_AREAS.map(({ icon: Icon, title, description }) => (
+
+      <div className="about-subsection" data-heading-reveal>
+        <h3 className="about-subheading">Core competencies</h3>
+      </div>
+      <div className="about-focus about-competencies" aria-label="Core competencies">
+        {CORE_COMPETENCIES.map(({ title, description }, index) => (
           <div key={title} className="content-frame" data-scroll-reveal>
-          <article data-reveal-item>
-            <Icon size={24} aria-hidden="true" />
-            <h3>{title}</h3>
-            <p>{description}</p>
-          </article>
+            <article data-reveal-item>
+              <span className="about-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+              <h4>{title}</h4>
+              <p>{description}</p>
+            </article>
           </div>
         ))}
       </div>
+
+      <div className="about-subsection" data-heading-reveal>
+        <h3 className="about-subheading">How I work</h3>
+      </div>
+      <ol className="about-principles" aria-label="Development philosophy">
+        {DEVELOPMENT_PRINCIPLES.map(({ title, description }) => (
+          <li key={title}><strong>{title}</strong><span>{description}</span></li>
+        ))}
+      </ol>
     </div>
   </section>
 );
